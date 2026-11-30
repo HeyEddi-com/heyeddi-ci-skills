@@ -23,7 +23,7 @@ npx skills add HeyEddi-com/heyeddi-ci-skills -a cursor -y --skill '*'
 Pin a release:
 
 ```bash
-npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.6.0 -a cursor -y --skill '*'
+npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.7.0 -a cursor -y --skill '*'
 ```
 
 Full open toolkit (design, handoff, human PR review, …):
@@ -32,7 +32,7 @@ Full open toolkit (design, handoff, human PR review, …):
 npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 ```
 
-## Pack (v1.6.0)
+## Pack (v1.7.0)
 
 | Skill | Role |
 |-------|------|
@@ -42,6 +42,7 @@ npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 | `@heyeddi-ci-runners` | Spot: GHA overflow/always and sealed `pipeline:` jobs |
 | `@heyeddi-ci-guide` | Commands, auth, feedback paths |
 | `@heyeddi` | Router, working agreement, next step |
+| `@heyeddi-communication` | Chat style mode from `stack.json`, ask only on need |
 | `@heyeddi-setup` | Repo preferences |
 | `@heyeddi-local-first` | Permission check for commit, push, PR, merge |
 | `@pre-merge-gate` | Merge readiness |

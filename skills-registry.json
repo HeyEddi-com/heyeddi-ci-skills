@@ -1,9 +1,10 @@
 {
   "name": "heyeddi-ci-skills",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "CI-only HeyEddi agent skills (published mirror; SSOT is HeyEddi-com/heyeddi-skills).",
   "skills": [
     "heyeddi-ci-config",
+    "heyeddi-communication",
     "heyeddi-ci-guide",
     "heyeddi-pr-respond",
     "heyeddi-ci-fails",
