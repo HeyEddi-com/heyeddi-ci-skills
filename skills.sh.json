@@ -6,18 +6,22 @@
       "title": "HeyEddi CI",
       "description": "Configure eddi-ci.yaml, respond to HeyEddi findings, diagnose failing checks, and author pipeline YAML. Includes the permission and merge-gate skills they call.",
       "skills": [
-        "heyeddi-ci-config",
-        "heyeddi-communication",
-        "heyeddi-ci-guide",
-        "heyeddi-pr-respond",
-        "heyeddi-ci-fails",
-        "heyeddi-ci-runners",
         "heyeddi",
+        "heyeddi-orchestrator",
         "heyeddi-setup",
+        "heyeddi-communication",
         "heyeddi-local-first",
-        "pre-merge-gate",
         "engineering-excellence",
-        "heyeddi-product"
+        "pre-merge-gate",
+        "heyeddi-intake",
+        "heyeddi-product",
+        "ux-flow-auditor",
+        "heyeddi-pr-review",
+        "heyeddi-pr-respond",
+        "heyeddi-ci-config",
+        "heyeddi-ci-guide",
+        "heyeddi-ci-fails",
+        "heyeddi-ci-runners"
       ]
     }
   ]

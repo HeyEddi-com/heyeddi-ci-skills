@@ -23,7 +23,7 @@ npx skills add HeyEddi-com/heyeddi-ci-skills -a cursor -y --skill '*'
 Pin a release:
 
 ```bash
-npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.10.6 -a cursor -y --skill '*'
+npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.11.0 -a cursor -y --skill '*'
 ```
 
 Full open toolkit (design, handoff, human PR review, …):
@@ -32,7 +32,7 @@ Full open toolkit (design, handoff, human PR review, …):
 npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 ```
 
-## Pack (v1.10.6)
+## Pack (v1.11.0)
 
 | Skill | Role |
 |-------|------|
@@ -48,6 +48,10 @@ npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 | `@pre-merge-gate` | Merge readiness |
 | `@engineering-excellence` | Engineering and cost audits |
 | `@heyeddi-product` | Backlog and product review |
+| `@heyeddi-orchestrator` | Deprecated alias for `@heyeddi` |
+| `@heyeddi-intake` | Prompt to product brief |
+| `@ux-flow-auditor` | User flow audit |
+| `@heyeddi-pr-review` | Review a PR with inline findings |
 
 ## Product honesty
 
