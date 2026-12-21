@@ -1,10 +1,10 @@
-# HeyEddi CI Skills
+# HeyEddi Code Review Skills
 
 [![skills.sh](https://skills.sh/b/HeyEddi-com/heyeddi-ci-skills)](https://skills.sh/HeyEddi-com/heyeddi-ci-skills)
 
 Badge populates after skills.sh indexes the first installs.
 
-**Product-specific agent skills for [HeyEddi CI](https://ci.heyeddi.com)**, not a general CI toolkit. Use these when your GitHub App is HeyEddi CI: `eddi-ci.yaml`, PR findings, failing Checks, and Spot runners.
+**Product-specific agent skills for [HeyEddi Code Review](https://ci.heyeddi.com)**, not a general CI toolkit. Use these when your GitHub App is HeyEddi Code Review: `eddi-ci.yaml`, PR findings, failing Checks, and Spot runners.
 
 **Product:** [ci.heyeddi.com](https://ci.heyeddi.com) · **Policy docs:** [ci.heyeddi.com/docs#policy](https://ci.heyeddi.com/docs#policy)
 
@@ -23,7 +23,7 @@ npx skills add HeyEddi-com/heyeddi-ci-skills -a cursor -y --skill '*'
 Pin a release:
 
 ```bash
-npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.12.3 -a cursor -y --skill '*'
+npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.12.4 -a cursor -y --skill '*'
 ```
 
 Full open toolkit (design, handoff, human PR review, …):
@@ -32,12 +32,12 @@ Full open toolkit (design, handoff, human PR review, …):
 npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 ```
 
-## Pack (v1.12.3)
+## Pack (v1.12.4)
 
 | Skill | Role |
 |-------|------|
 | `@heyeddi-ci-config` | Author `eddi-ci.yaml` from the live policy contract |
-| `@heyeddi-pr-respond` | Reply to all PR review feedback (human + HeyEddi CI) |
+| `@heyeddi-pr-respond` | Reply to all PR review feedback (human + HeyEddi Code Review) |
 | `@heyeddi-ci-fails` | Diagnose failing GitHub Checks |
 | `@heyeddi-ci-runners` | Spot: GHA overflow/always and sealed `pipeline:` jobs |
 | `@heyeddi-ci-guide` | Commands, auth, feedback paths |
