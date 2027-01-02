@@ -23,7 +23,7 @@ npx skills add HeyEddi-com/heyeddi-ci-skills -a cursor -y --skill '*'
 Pin a release:
 
 ```bash
-npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.12.11 -a cursor -y --skill '*'
+npx skills add https://github.com/HeyEddi-com/heyeddi-ci-skills/tree/v1.12.12 -a cursor -y --skill '*'
 ```
 
 Full open toolkit (design, handoff, human PR review, …):
@@ -32,7 +32,7 @@ Full open toolkit (design, handoff, human PR review, …):
 npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 ```
 
-## Pack (v1.12.11)
+## Pack (v1.12.12)
 
 | Skill | Role |
 |-------|------|
@@ -55,7 +55,7 @@ npx skills add HeyEddi-com/heyeddi-skills -a cursor -y --skill '*'
 
 ## Product honesty
 
-- **Merging**: below production the agent merges once `@pre-merge-gate --signoff` exits 0; a production merge takes **authorize merge** in the current turn
+- **Merging**: below production the agent merges once `@pre-merge-gate --signoff` exits 0; a production merge takes the user's yes in the current turn (**authorize merge**, or a yes to a question that names the PR and what it ships)
 - **No structured FP API yet** — use PR debate / `support@heyeddi.com`
 - **Runners**: Spot is shipped; claim a job ran only with Check or Spot evidence
 - **PR scratch** under `.heyeddi/docs/pr-*` is ephemeral / gitignored
